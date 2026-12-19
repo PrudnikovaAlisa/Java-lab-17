@@ -1,0 +1,17 @@
+.root { -fx-font-family: "SansSerif"; -fx-font-size: 14px; -fx-background-color: #f4f6fb; -fx-padding: 26; }
+.label { -fx-text-fill: #34415c; }
+.heading { -fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #182442; }
+.button, .text-field, .combo-box { -fx-background-radius: 8; -fx-padding: 10 15; -fx-background-color: white; }
+.button, .combo-box { -fx-cursor: hand; }
+#add { -fx-background-color: #414bc1; -fx-text-fill: white; -fx-font-weight: bold; }
+#add:hover { -fx-background-color: #30399d; }
+.delete { -fx-text-fill: #58617c; -fx-background-color: #edf0f7; -fx-padding: 6 10; }
+.delete:hover { -fx-text-fill: #aa1932; -fx-background-color: #ffeaeb; }
+.list-view { -fx-background-color: white; -fx-background-radius: 12; -fx-padding: 6; }
+.list-cell { -fx-background-color: white; -fx-padding: 12 10; }
+.list-cell:filled { -fx-cursor: hand; -fx-border-color: transparent transparent #edf0f7 transparent; }
+.list-cell:filled:hover { -fx-background-color: #f6f7ff; }
+.list-cell .label { -fx-padding: 5 8; -fx-background-radius: 6; }
+.toggle-button { -fx-background-color: transparent; -fx-background-radius: 8; -fx-text-fill: #455174; -fx-cursor: hand; -fx-padding: 8 11; }
+.toggle-button:hover { -fx-background-color: #e8ebf6; }
+.toggle-button:selected { -fx-background-color: #dfe3ff; -fx-text-fill: #263699; -fx-font-weight: bold; }
